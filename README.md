@@ -10,8 +10,8 @@
 $ neofetch
                             ###                   attractivetoad
                          +++%%%                   --------------
-                         +++%%%                   ou:          "linux"
-                         ###                      uptime:      "22y"
+                         +++%%%                   os:          "linux"
+                         ###                      uptime:      "23y"
                 ++++++###%%%######                position:    "Austria"
                 ++++++###%%%######                editor:      "terminal"
          ++++===...===%%%+++---===#######         hobbies:     ["gaming", "sleeping", "drinking"]
