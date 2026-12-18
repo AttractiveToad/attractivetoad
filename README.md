@@ -1,6 +1,6 @@
 <h3 align="center">Hi.</h3>
 
-<p align="center">I write code, sometimes on purpose.</p>
+<p align="center">I write code, sometimes with purpose.</p>
 
 ---
 
